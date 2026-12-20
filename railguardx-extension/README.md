@@ -6,12 +6,22 @@ RailGuardX is a Chrome extension that checks what people type into AI tools *bef
 
 > **Status:** working prototype, not yet independently security audited. Built with AI coding assistants (ChatGPT and Claude).
 >
-> **Demo video (about 1 minute):** [Watch it here](ADD-YOUR-VIDEO-LINK)
+> **Demo video (about 1 minute):** [Watch it here](https://youtu.be/IWfKzxmBGYA)
+>
+> **Website:** [railguardx.ai/early](https://www.railguardx.ai/early)
 
-<!--
-Screenshot placeholder. Save your screenshot as docs/images/blocked-message.png, then remove the comment markers around the image line below.
-![RailGuardX blocking a message that contains an API key](docs/images/blocked-message.png)
--->
+<img width="991" height="1043" alt="Screenshot 2026-12-19 205636" src="https://github.com/user-attachments/assets/b6479973-a350-48ee-8fac-655b5996198f" />
+
+<img width="2487" height="1366" alt="Screenshot 2026-12-19 213205" src="https://github.com/user-attachments/assets/d271d17f-3e13-4429-ac17-b81eb9edb1ec" />
+
+<img width="2487" height="1286" alt="Screenshot 2026-12-19 213341" src="https://github.com/user-attachments/assets/70206eab-d2cf-4f8b-9989-51877036a6ca" />
+
+<img width="420" height="610" alt="Screenshot 2026-12-19 213122" src="https://github.com/user-attachments/assets/59bec603-542d-48da-9665-9bca12f82c83" />
+
+<img width="685" height="242" alt="Screenshot 2026-12-19 113149" src="https://github.com/user-attachments/assets/152bdcd8-794e-4b2a-a14f-1b96bc3197bb" />
+
+<img width="2171" height="571" alt="Screenshot 2026-12-19 213214" src="https://github.com/user-attachments/assets/f617031b-6500-498a-922d-3054a42dbe7e" />
+
 
 ## The problem
 
@@ -87,11 +97,13 @@ A tool that watches messages has to be careful with them, so privacy shaped the 
 
 The dashboard and the policy service are private, so they are not in this repository. In short, administrators can:
 
-- write and manage policies in plain English
-- test a message against their policies in a playground that never logs anything
+- write their own policies in plain English, or let the guided policy builder create a starting set: answer a few questions about the industry and what needs protecting, and it generates ready to use policies that can be edited at any time
+- test any policy in the dashboard playground, which runs a message through the same rules the extension uses without logging anything or alerting anyone
 - watch violations arrive live and respond to them
 - organize people into departments and control each person's access
 - review an audit trail of everything that happened
+
+**Known limits:** key detection covers these common formats today. Newer provider formats, such as OpenAI project keys, Anthropic keys, Google API keys, and Slack tokens, are not covered yet, and a random word is never treated as a key. Adding more formats is the next planned improvement.
 
 ## Architecture
 
@@ -107,7 +119,7 @@ flowchart LR
   D -->|"unreachable or signed out"| X
 ```
 
-## Engineering notes
+## notes
 
 - **Google Chrome extension V3** extension written in plain JavaScript. It asks for only two Chrome permissions (storage and alarms), plus access to the supported AI sites.
 - **Built to survive page changes.** AI sites change their pages often. Each platform file supports lists of fallback selectors, the detector can see into shadow DOM, and if every selector goes stale it falls back to the focused text box. A broken selector means "still checked", never "sent unchecked".
