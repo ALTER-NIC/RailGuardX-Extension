@@ -126,19 +126,7 @@ extension/            The Chrome extension source
 
 The server, dashboard, and database are not included.
 
-## Trying it yourself
-
-The checks need an account on the hosted service, which is currently in private beta. If you load the extension without one, it blocks sending on the supported sites on purpose, because a person who is not signed in cannot be governed.
-
-What you can run without an account:
-
-```
-npm test
-```
-
-That runs the full detector and policy compiler test suites with Node. The demo video shows the complete flow.
-
-## Author
+## Dev
 
 Built by Nic Lopez, a Computer Science student (Cybersecurity concentration, Artificial Intelligence minor) at Virginia Commonwealth University.
 
