@@ -109,10 +109,10 @@ flowchart LR
 
 ## Engineering notes
 
-- **Chrome Manifest V3** extension written in plain JavaScript. It asks for only two Chrome permissions (storage and alarms), plus access to the supported AI sites.
+- **Google Chrome extension V3** extension written in plain JavaScript. It asks for only two Chrome permissions (storage and alarms), plus access to the supported AI sites.
 - **Built to survive page changes.** AI sites change their pages often. Each platform file supports lists of fallback selectors, the detector can see into shadow DOM, and if every selector goes stale it falls back to the focused text box. A broken selector means "still checked", never "sent unchecked".
 - **Session handling.** Sign in tokens refresh on a schedule using a Chrome alarm.
-- **Tested.** 57 automated tests cover the detectors and the policy compiler. Run them with `npm test`.
+- **Tested.** 57 automated tests cover the detectors and the policy compiler.
 - **Rest of the stack (private):** TypeScript, Next.js and React, and Supabase (Postgres with row level security and realtime updates), deployed on Vercel.
 
 ## What is in this repository
