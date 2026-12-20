@@ -1,6 +1,6 @@
 # RailGuardX
 
-**A guardrail for AI usage, built into the browser.**
+**A guardrail for AI usage, built into your browser.**
 
 RailGuardX is a Chrome extension that checks what people type into AI tools *before* it is sent. It catches things like API keys, card numbers, Social Security numbers, and confidential project names, and stops them from leaving the company.
 
