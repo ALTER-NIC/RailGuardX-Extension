@@ -6,7 +6,7 @@ RailGuardX is a Chrome extension that checks what people type into AI tools *bef
 
 > **Status:** working prototype, not yet independently security audited. Built with AI coding assistants (ChatGPT and Claude).
 >
-> **Demo video (about 1 minute):** [Watch it here](https://youtu.be/IWfKzxmBGYA)
+> **Demo video (about 3 minutes):** [Watch it here](https://youtu.be/IWfKzxmBGYA)
 >
 > **Website:** [railguardx.ai/early](https://www.railguardx.ai/early)
 
