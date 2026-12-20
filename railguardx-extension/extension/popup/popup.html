@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <svg class="mark" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path
+            d="M12 2.5 4.5 5.5v6c0 4.6 3.2 8.4 7.5 9.9 4.3-1.5 7.5-5.3 7.5-9.9v-6L12 2.5Z"
+            fill="#CF6130"
+          />
+          <path
+            d="m8.8 11.8 2.2 2.2 4.4-4.6"
+            stroke="#FFF7EC"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            fill="none"
+          />
+        </svg>
+        <span class="wordmark">RailGuardX</span>
+      </div>
+      <span id="version" class="version"></span>
+    </header>
+
+    <!-- Signed out -->
+    <section id="login-view" class="view hidden">
+      <h1>Company policy for AI&nbsp;chats</h1>
+      <p class="sub">
+        Checks every message to ChatGPT, Claude, Gemini, Perplexity and
+        Copilot against your company's policy — before it sends.
+      </p>
+      <form id="login-form">
+        <label for="email">Work email</label>
+        <input id="email" type="email" autocomplete="email" required />
+        <label for="password">Password</label>
+        <input
+          id="password"
+          type="password"
+          autocomplete="current-password"
+          required
+        />
+        <p id="login-error" class="error hidden"></p>
+        <button id="login-button" type="submit" class="btn primary">
+          Connect to RailGuardX
+        </button>
+      </form>
+      <ol class="steps">
+        <li><span>1</span>Sign in with your work account</li>
+        <li><span>2</span>Open ChatGPT, Claude or Gemini</li>
+        <li><span>3</span>Messages are checked before they send</li>
+      </ol>
+    </section>
+
+    <!-- Signed in -->
+    <section id="connected-view" class="view hidden">
+      <div class="status-card">
+        <span id="status-dot" class="dot ok"></span>
+        <div>
+          <p id="status-title" class="status-title">Protected</p>
+          <p id="org-name" class="muted"></p>
+        </div>
+      </div>
+      <p id="status-note" class="note hidden"></p>
+
+      <div class="stats">
+        <div class="stat">
+          <span id="stat-checked">0</span><label>Checked</label>
+        </div>
+        <div class="stat">
+          <span id="stat-warned">0</span><label>Warned</label>
+        </div>
+        <div class="stat">
+          <span id="stat-blocked">0</span><label>Blocked</label>
+        </div>
+      </div>
+
+      <div class="events">
+        <h2>Recent activity</h2>
+        <ul id="event-list"></ul>
+        <p id="events-empty" class="muted small">
+          No checks yet — open a supported AI site and send a message.
+        </p>
+      </div>
+
+      <div class="actions">
+        <a
+          id="dashboard-link"
+          class="btn primary"
+          target="_blank"
+          rel="noreferrer"
+          >Open dashboard</a
+        >
+        <button id="signout-button" class="btn ghost">Sign out</button>
+      </div>
+    </section>
+
+    <footer>Policies are managed by your organization</footer>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

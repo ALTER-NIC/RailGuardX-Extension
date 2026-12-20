@@ -1,0 +1,10 @@
+{
+  "name": "railguardx-extension",
+  "version": "1.1.1",
+  "private": true,
+  "description": "Chrome extension that checks messages to AI tools against company policies before they send.",
+  "scripts": {
+    "test": "node extension/content-scripts/local-detect.test.js && node extension/content-scripts/rule-engine.test.js"
+  },
+  "license": "UNLICENSED"
+}
