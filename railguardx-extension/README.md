@@ -142,7 +142,7 @@ That runs the full detector and policy compiler test suites with Node. The demo 
 
 Built by Nic Lopez, a Computer Science student (Cybersecurity concentration, Artificial Intelligence minor) at Virginia Commonwealth University.
 
-[LinkedIn](ADD-YOUR-LINKEDIN-URL)
+[LinkedIn](https://www.linkedin.com/in/nicolas-lopez-8073b626b/)
 
 ## License
 
