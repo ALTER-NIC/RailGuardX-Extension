@@ -15,7 +15,9 @@ Screenshot placeholder. Save your screenshot as docs/images/blocked-message.png,
 
 ## The problem
 
-People paste secrets and client data into AI chat tools all the time, usually without thinking about it. Companies want their teams using AI, but they have no checkpoint at the moment a message is sent. RailGuardX is that checkpoint.
+People use ChatGPT, Claude, Perplexity, and other AI tools every day, and they paste in whatever helps them finish the job: client names, contracts, source code, customer records, API keys, and passwords. Once a message is sent, the company no longer controls where that information goes. Depending on the tool and the plan, it can be stored, reviewed by the provider, or used to improve the product. For a business, that is a privacy risk, a compliance risk, and an easy way for secrets and confidential data to leak by accident.
+
+Employers and startups want the speed and efficiency that AI gives their teams, but the risk to private company data makes many of them cautious. RailGuardX is built to take that worry away, so teams can use AI tools with confidence while sensitive information stays inside the company.
 
 ## What it does
 
